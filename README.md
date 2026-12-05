@@ -26,6 +26,7 @@ site/
   assets/           站点图标、两个项目的应用图标与社交分享图 og.png
 scripts/
   og-image.py       重新生成 og.png（1200×630）
+  indexnow.sh       提交 sitemap 里的 URL 到 IndexNow（Bing / Yandex）
 wrangler.jsonc      Cloudflare Workers 静态资源与自定义域名配置
 ```
 
@@ -41,6 +42,7 @@ wrangler.jsonc      Cloudflare Workers 静态资源与自定义域名配置
 - 换了社交分享图时执行 `python3 scripts/og-image.py`，输出的 `site/assets/og.png` 会被 `og:image` 与 `twitter:image` 引用。
 - 两份页面的 `canonical`、`hreflang`（`zh-CN` / `en` / `x-default`）与 sitemap 必须互相对应，改域名或路径时一起改。
 - 提交收录：Google Search Console 建议用「域名」资源 + DNS TXT 验证，一次覆盖 `alickx.dev` 与全部子域；Bing Webmaster Tools 可以直接从 GSC 导入，再提交 `https://alickx.dev/sitemap.xml`。
+- 新增或改动页面后执行 `sh scripts/indexnow.sh`，会把 sitemap 里的地址推给 IndexNow（Bing / Yandex 共享接口），比等爬虫重抓快得多。站点根目录的 `site/<KEY>.txt` 是 IndexNow 的归属校验文件，不要删。
 
 ## 部署
 
