@@ -7,22 +7,103 @@
   <meta name="theme-color" content="#f5f5f7">
   <title>Alickx · 开源软件目录</title>
   <meta name="description" content="Alickx 维护的开源应用：Pinweld 截图贴图工具，FundBar macOS 菜单栏基金应用。附支持平台、官网和源码。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Alickx">
   <link rel="canonical" href="https://alickx.dev/">
+  <link rel="alternate" hreflang="zh-CN" href="https://alickx.dev/">
+  <link rel="alternate" hreflang="en" href="https://alickx.dev/en/">
+  <link rel="alternate" hreflang="x-default" href="https://alickx.dev/en/">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alickx.dev">
   <meta property="og:title" content="Alickx · 开源软件目录">
   <meta property="og:description" content="我维护的独立应用，附支持平台、官网和源码。">
   <meta property="og:url" content="https://alickx.dev/">
   <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://alickx.dev/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Alickx.dev — 开源软件目录：Pinweld 与 FundBar。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alickx · 开源软件目录">
+  <meta name="twitter:description" content="我维护的独立应用，附支持平台、官网和源码。">
+  <meta name="twitter:image" content="https://alickx.dev/assets/og.png">
+  <meta name="twitter:image:alt" content="Alickx.dev — 开源软件目录：Pinweld 与 FundBar。">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://alickx.dev/#website",
+        "url": "https://alickx.dev/",
+        "name": "Alickx.dev",
+        "description": "Alickx 维护的开源软件目录：Pinweld 截图贴图工具，FundBar macOS 菜单栏基金应用。",
+        "inLanguage": ["zh-CN", "en"],
+        "publisher": { "@id": "https://alickx.dev/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://alickx.dev/#person",
+        "name": "Alickx",
+        "url": "https://alickx.dev/",
+        "jobTitle": "独立开发者",
+        "description": "Alickx 是独立开发者，用 Go 与 MyGo 编写跨平台桌面工具，项目以 MIT 协议开源。",
+        "knowsAbout": ["桌面应用开发", "Go", "MyGo", "截图工具", "macOS 应用", "开源软件"],
+        "sameAs": ["https://github.com/Alickx"]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://alickx.dev/#projects",
+        "name": "Alickx 维护的开源项目",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 2,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Pinweld",
+              "url": "https://pinweld.alickx.dev/",
+              "description": "原生截图与桌面贴图工具，内置离线表格 OCR，支持 macOS、Windows 与 Linux。",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "macOS 14+, Windows 10+, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "FundBar",
+              "url": "https://fundbar.alickx.dev/",
+              "description": "开源的 macOS 菜单栏基金工具：盘中估值、净值走势、持仓收益与组合透视。",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "macOS",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="topbar shell">
     <a class="brand" href="/"><span class="prompt" aria-hidden="true">&gt;_</span>Alickx.dev</a>
     <nav aria-label="站点导航">
-      <a href="https://github.com/Alickx">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="#about">关于</a>
+      <a href="https://github.com/Alickx" rel="me">GitHub <span aria-hidden="true">↗</span></a>
+      <a class="lang-switch" href="/en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <button class="appearance-toggle" type="button" aria-label="深色模式" aria-pressed="false" hidden>
         <svg class="moon" aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 13.9A8.9 8.9 0 0 1 10.1 3.2 9 9 0 1 0 20.8 13.9Z"/></svg>
         <svg class="sun" aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>
@@ -44,7 +125,7 @@
       <ul class="packages" role="list">
         <li class="package columns">
           <div class="package-detail">
-            <img class="package-icon" src="assets/pinweld-icon.webp" width="50" height="50" alt="">
+            <img class="package-icon" src="assets/pinweld-icon.webp" width="50" height="50" alt="Pinweld 应用图标">
             <div>
               <h2>Pinweld</h2>
               <p>截图、标注，把参考图贴在桌面最上层。</p>
@@ -58,7 +139,7 @@
         </li>
         <li class="package columns">
           <div class="package-detail">
-            <img class="package-icon" src="assets/fundbar-icon.webp" width="50" height="50" alt="">
+            <img class="package-icon" src="assets/fundbar-icon.webp" width="50" height="50" alt="FundBar 应用图标">
             <div>
               <h2>FundBar</h2>
               <p>在 Mac 菜单栏看基金估值与持仓收益。</p>
@@ -72,6 +153,28 @@
         </li>
       </ul>
     </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">关于 Alickx</h2>
+      <div class="about-body">
+        <p>我是 Alickx，独立开发者。日常用 Go 与 MyGo 写桌面应用，偏好本地优先、免登录、数据留在自己机器上的小工具。</p>
+        <p>目前维护两个开源项目：<a href="https://pinweld.alickx.dev/">Pinweld</a> 是 macOS、Windows 与 Linux 上的截图与桌面贴图工具，内置离线表格 OCR；<a href="https://fundbar.alickx.dev/">FundBar</a> 是 macOS 菜单栏基金应用，用来看盘中估值、净值走势与持仓收益。</p>
+        <p>两个项目都以 MIT 协议开源，源码在 <a href="https://github.com/Alickx" rel="me">GitHub</a>。安装包、版本说明与校验值都放在各自的官网，遇到问题可以直接提 Issue。</p>
+      </div>
+      <dl class="about-facts">
+        <div><dt>在做的事</dt><dd>跨平台桌面工具、本地优先的小应用</dd></div>
+        <div><dt>常用技术</dt><dd>Go、MyGo，以及原生窗口与系统能力集成</dd></div>
+        <div><dt>授权方式</dt><dd>MIT 开源，免费下载</dd></div>
+      </dl>
+    </section>
   </main>
+
+  <footer class="site-footer shell">
+    <p>© 2026 Alickx · 项目源码在 <a href="https://github.com/Alickx" rel="me">GitHub</a></p>
+    <nav aria-label="页脚链接">
+      <a href="/en/" hreflang="en" lang="en">English</a>
+      <a href="/sitemap.xml">Sitemap</a>
+    </nav>
+  </footer>
 </body>
 </html>
